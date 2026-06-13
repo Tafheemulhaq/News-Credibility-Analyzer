@@ -1,0 +1,14 @@
+# Version: 1.0.0
+# Add project dependencies here
+numpy
+pandas
+torch
+torchvision
+transformers
+requests
+python-dotenv
+pytest
+moviepy
+openai-whisper
+opencv-python
+scikit-learn
